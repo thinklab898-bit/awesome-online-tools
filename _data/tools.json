@@ -383,5 +383,13 @@
     "name": "Destiny Matrix Calculator",
     "pricing": "Free",
     "url": "https://freedestinymatrixcalculator.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Checks whether shopping is within the duty-free allowance on arrival in Korea, the US, Japan, Australia or the EU, and estimates the duty and tax.",
+    "featured": false,
+    "name": "DutyCheck",
+    "pricing": "Free",
+    "url": "https://thinklab898-bit.github.io/10-duty-calculator/"
   }
 ]
